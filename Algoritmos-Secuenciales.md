@@ -1,5 +1,6 @@
 
-![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/e0039d07-5d89-494b-b3f9-ad0130e9ca3b)
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/19425ffc-d19a-4d52-b934-43267c1d3d08)
+
 
 
 
