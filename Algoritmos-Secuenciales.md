@@ -18,6 +18,12 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/abeb9dba-7256-4545-83a6-5f412a514115)
 
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/2d4aab0d-757e-4b70-8b0a-55710674f071)
+
+
+
+
+
 
 
 
