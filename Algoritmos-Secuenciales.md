@@ -14,11 +14,10 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/78ddcc49-dde1-4fa1-8817-9445eed2760e)
 
-
-![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/d2d97863-337c-4774-a105-59c7bd242579)
-
-
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/95b7b92e-ade5-4914-9e8b-1db3b072e66d)
+
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/abeb9dba-7256-4545-83a6-5f412a514115)
+
 
 
 
