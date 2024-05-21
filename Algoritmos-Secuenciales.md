@@ -25,6 +25,10 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/b320aed9-1ce0-49d4-a03c-2ebad326ad0c)
 
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/4c82c109-eb19-416c-80aa-69f8c4aecdde)
+
+
+
 
 
 
