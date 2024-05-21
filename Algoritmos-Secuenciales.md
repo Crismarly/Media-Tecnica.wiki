@@ -23,6 +23,9 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/24cedad0-2c70-4a8f-af12-b36d6e642bf0)
 
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/b320aed9-1ce0-49d4-a03c-2ebad326ad0c)
+
+
 
 
 
