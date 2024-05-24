@@ -27,6 +27,11 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/4c82c109-eb19-416c-80aa-69f8c4aecdde)
 
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/2601af14-a7dc-40a5-a48f-873df2f9c894)
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/14422951-b5a5-49a7-8e98-9103c8d49367)
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/1f9a59b6-a23c-45b7-bc0a-09ca4de519ca)
+
+
 
 
 
