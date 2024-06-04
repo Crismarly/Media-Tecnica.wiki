@@ -32,12 +32,10 @@ Ejercicios suma de dos numeros
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/1f9a59b6-a23c-45b7-bc0a-09ca4de519ca)
 
 
+En programación, un vector (también conocido como arreglo o array) es una estructura de datos que puede contener un conjunto ordenado de elementos del mismo tipo. Estos elementos están indexados, lo que significa que cada uno tiene una posición única dentro del vector, que se puede acceder mediante un número entero conocido como índice.
 
+Los vectores son utilizados para almacenar datos de manera eficiente y permiten acceder, modificar y manipular los elementos individuales utilizando sus índices. Son ampliamente utilizados en programación debido a su versatilidad y eficiencia en la gestión de conjuntos de datos homogéneos.
 
+Por ejemplo, en lenguajes como C++, Java o Python, puedes declarar un vector para almacenar una serie de números enteros de la siguiente manera:
 
-
-
-
-
-
-
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/39611fcf-2b1c-4c8b-83ee-a9632dbe6b98)
