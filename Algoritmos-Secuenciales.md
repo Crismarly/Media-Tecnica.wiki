@@ -39,3 +39,6 @@ Los vectores son utilizados para almacenar datos de manera eficiente y permiten 
 Por ejemplo, en lenguajes como C++, Java o Python, puedes declarar un vector para almacenar una serie de números enteros de la siguiente manera:
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/39611fcf-2b1c-4c8b-83ee-a9632dbe6b98)
+
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/5248013b-7c3c-4fe6-a736-7f352d2db1d3)
+
