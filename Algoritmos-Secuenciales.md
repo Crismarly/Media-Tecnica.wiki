@@ -56,3 +56,6 @@ Por ejemplo, en lenguajes como C++, Java o Python, puedes declarar un vector par
 
 ![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/92da8884-6a78-4025-8586-6b8b7398f8d8)
 
+![image](https://github.com/Crismarly/Media-Tecnica/assets/166139450/224ed5fb-baf9-4327-be1b-fe13106ddc13)
+
+
